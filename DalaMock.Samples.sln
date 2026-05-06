@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DalaMock.Sample", "DalaMock.Sample\DalaMock.Sample.csproj", "{7406A98A-2554-4910-8ADB-46EB1164FDC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DalaMock.Sample.Mock", "DalaMock.Sample.Mock\DalaMock.Sample.Mock.csproj", "{418496AD-53FA-46D8-95AD-44B0F7C905B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DalaMock.Sample.Tests", "DalaMock.Sample.Tests\DalaMock.Sample.Tests.csproj", "{510420BB-6481-4BE6-8D6E-C3538A9AF875}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7406A98A-2554-4910-8ADB-46EB1164FDC3}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{7406A98A-2554-4910-8ADB-46EB1164FDC3}.Debug|Any CPU.Build.0 = Debug|x64
+		{7406A98A-2554-4910-8ADB-46EB1164FDC3}.Release|Any CPU.ActiveCfg = Release|x64
+		{7406A98A-2554-4910-8ADB-46EB1164FDC3}.Release|Any CPU.Build.0 = Release|x64
+		{418496AD-53FA-46D8-95AD-44B0F7C905B7}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{418496AD-53FA-46D8-95AD-44B0F7C905B7}.Debug|Any CPU.Build.0 = Debug|x64
+		{418496AD-53FA-46D8-95AD-44B0F7C905B7}.Release|Any CPU.ActiveCfg = Release|x64
+		{418496AD-53FA-46D8-95AD-44B0F7C905B7}.Release|Any CPU.Build.0 = Release|x64
+		{510420BB-6481-4BE6-8D6E-C3538A9AF875}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{510420BB-6481-4BE6-8D6E-C3538A9AF875}.Debug|Any CPU.Build.0 = Debug|x64
+		{510420BB-6481-4BE6-8D6E-C3538A9AF875}.Release|Any CPU.ActiveCfg = Release|x64
+		{510420BB-6481-4BE6-8D6E-C3538A9AF875}.Release|Any CPU.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal
